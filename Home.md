@@ -5,7 +5,7 @@ Welcome to the interactive-cleanup-ros wiki! :bowtie:
 
 ### Overview of the Interactive Cleanup
 
-- [System Overview](https://github.com/PartnerRobotChallengeVirtual/interactive-cleanup-unity/wiki/SystemOverview) (Jump to another wiki page)
+- [System Overview](https://github.com/RoboCupatHomeSim/interactive-cleanup-unity/wiki/SystemOverview) (Jump to another wiki page)
 
 ### Details of the ROS package
 - [Launch Files](LaunchFiles)

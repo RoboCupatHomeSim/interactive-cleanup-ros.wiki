@@ -3,7 +3,7 @@
 ## Operate HSR
 Operate a robot by subscribing and publishing several ROS topics.  
 For details please see the following wiki.  
-https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/RosTopics
+https://github.com/RoboCupatHomeSim/common-unity/wiki/RosTopics
 
 ## Communicate with Human Avatar
 Sending and receiving of event messages between the human avatar and the robot is performed using original ROS messages (interactive_cleanup/InteractiveClanupMsg).
